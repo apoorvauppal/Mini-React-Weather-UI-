@@ -3,15 +3,14 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 
-function WeatherCard({city, temperature, condition, icon}){
+function WeatherCard({city, temperature, condition}){
   return(
     <article className='weather-card'>
       <h3>city</h3>
       <p>temperature</p>
-      <p>termperature</p>
-
+      <p>condition</p>
     </article>
-  )
+  );
 }
 
 
