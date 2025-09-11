@@ -1,1 +1,1 @@
-function WeatherCard()
+function WeatherCard({})
