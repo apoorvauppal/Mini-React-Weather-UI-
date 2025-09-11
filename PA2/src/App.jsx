@@ -5,7 +5,9 @@ import './App.css'
 
 function WeatherCard({city, temperature, condition, icon}){
   return(
-    <article className=''
+    <article className='weather-card'>
+      
+    </article>
   )
 }
 
