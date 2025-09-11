@@ -1,4 +1,3 @@
-
 import './App.css'
 
 function WeatherCard({city, temperature, condition}){
