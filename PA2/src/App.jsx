@@ -4,7 +4,9 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 function WeatherCard({city, temperature, condition, icon}){
-  
+  return(
+    
+  )
 }
 
 
