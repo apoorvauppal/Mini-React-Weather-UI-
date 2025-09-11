@@ -15,10 +15,9 @@ function WeatherCard({city, temperature, condition}){
 
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <WeatherCard city="Boston" temperature={78} condition="Sunny"></WeatherCard>
+    <WeatherCard city="Boston" temperature={78} condition="Sunny"/>
   )
 }
 
