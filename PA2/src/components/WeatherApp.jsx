@@ -2,6 +2,8 @@ import WeatherCard from "./WeatherCard";
 
 export default function WeatherApp(){
     return(
-        <div class
+        <div className="weather-app">
+            <h1
+        </div>
     )
 }
