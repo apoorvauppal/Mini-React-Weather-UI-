@@ -2,9 +2,9 @@ import './App.css'
 
 function WeatherCard({city, temperature, condition}){
   return(
-    <article className='weather-card'>
+    <div className='weather-card'>
       <h3>{city} {temperature} {condition}</h3>
-    </article>
+    </div>
   );
 }
 
