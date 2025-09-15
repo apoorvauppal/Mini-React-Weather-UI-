@@ -7,6 +7,8 @@ export default function WeatherApp(){
             <div className="card-holder">
                 <WeatherCard
                 city="Boston"
+                temperature={60}
+                condition="Cloudy"
             </div>
         </div>
     )
