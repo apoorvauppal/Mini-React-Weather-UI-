@@ -3,7 +3,7 @@ import './App.css'
 function WeatherCard({city, temperature, condition}){
   return(
     <article className='weather-card'>
-      <h3>{city} {temperatue}</h3>
+      <h3>{city} {temperature} {condition}</h3>
     </article>
   );
 }
@@ -12,7 +12,7 @@ function WeatherCard({city, temperature, condition}){
 function App() {
 
   return (
-    <WeatherCard city="Boston" temperature={78} condition="Sunny"/>
+    <WeatherCard city="Boston: " temperature={78} condition="Sunny"/>
   )
 }
 
