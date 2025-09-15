@@ -12,8 +12,7 @@ function WeatherCard({city, temperature, condition}){
 function App() {
 
   return (
-    <WeatherCard city="Boston: " temperature={78} condition="Sunny"/>
-    <WeatherCard city="New York City: " temperature={80} condition="Sunny"/>
+    <><WeatherCard city="Boston: " temperature={78} condition="Sunny" /><WeatherCard city="New York City: " temperature={80} condition="Sunny" /></>
   )
 }
 
