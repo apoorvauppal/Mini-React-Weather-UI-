@@ -5,3 +5,4 @@ function WeatherCard({city, temperature, condition}){
     </div>
   );
 }
+export default WeatherCard;
