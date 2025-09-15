@@ -13,6 +13,7 @@ function App() {
 
   return (
     <WeatherCard city="Boston: " temperature={78} condition="Sunny"/>
+    <WeatherCard city ="New York City: "
   )
 }
 
