@@ -4,8 +4,6 @@ function WeatherCard({city, temperature, condition}){
   return(
     <article className='weather-card'>
       <h3>{city}</h3>
-      <p>{temperature}</p>
-      <p>{condition}</p>
     </article>
   );
 }
