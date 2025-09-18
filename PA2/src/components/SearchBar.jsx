@@ -1,3 +1,5 @@
 function SearchBar({onSearch}){
-    return 
+    return{
+        <input
+    }
 }
