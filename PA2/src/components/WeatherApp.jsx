@@ -1,4 +1,5 @@
-import { useState } from "react"
+import { useState } from "react";
+import SearchBar from "./SearchBar"
 import WeatherCard from "./WeatherCard";
 
 export default function WeatherApp(){
