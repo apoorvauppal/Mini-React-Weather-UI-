@@ -34,8 +34,10 @@ export default function WeatherApp(){
             {!loading && weather && (
                 <WeatherCard
                 city = {weather.city}
-                temp=
+                temp={weather.temp}
+                condition={weather.condition}
+                />
             )}
         </div>
-    )
+    );
 }
