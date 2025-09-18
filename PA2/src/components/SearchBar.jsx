@@ -1,5 +1,5 @@
 import { useState } from "react";
 
 export default function SearchBar({ onSearch }){
-    const [city, setCity]
+    const [city, setCity] = useState("");
 }
