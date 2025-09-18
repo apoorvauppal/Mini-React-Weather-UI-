@@ -15,7 +15,8 @@ export default function SearchBar({ onSearch }){
             <input
             type="text"
             value={city}
-            onChange={(e) => setCity}
+            onChange={(e) => setCity(e.target.value)}
+            placeholder = "Enter a city"
         </div>
     )
 }
