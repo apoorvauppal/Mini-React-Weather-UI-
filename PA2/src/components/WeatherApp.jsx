@@ -30,7 +30,7 @@ export default function WeatherApp(){
             <SearchBar onSearch = {handleSearch} />
 
             {loading && <p>Loading...</p>}
-            {!loading && !weather}
+            {!loading && !weather && <p>Enter a city to see the weather.</p>}
         </div>
     )
 }
