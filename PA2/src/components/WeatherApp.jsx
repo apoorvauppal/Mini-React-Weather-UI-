@@ -31,7 +31,9 @@ export default function WeatherApp(){
 
             {loading && <p>Loading...</p>}
             {!loading && !weather && <p>Enter a city to see the weather.</p>}
-            {!loading && weather &&}
+            {!loading && weather && (
+                
+            )}
         </div>
     )
 }
