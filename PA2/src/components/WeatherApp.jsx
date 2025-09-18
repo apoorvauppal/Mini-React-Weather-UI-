@@ -13,6 +13,7 @@ export default function WeatherApp(){
     const[weather, setWeather] = useState(null);
 
     const handleSearch = (city) => {
-        
+        setLoading(true);
+        setWeather(null);
     }
 }
