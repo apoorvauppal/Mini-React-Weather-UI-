@@ -2,6 +2,10 @@ import { useState } from "react";
 import SearchBar from "./SearchBar"
 import WeatherCard from "./WeatherCard";
 
+const mockWeather = {
+    Boston:
+}
+
 export default function WeatherApp(){
     return(
         <div className="weather-app">
