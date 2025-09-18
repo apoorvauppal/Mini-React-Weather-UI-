@@ -20,7 +20,7 @@ export default function WeatherApp(){
             const data = mockWeather[city] || {temp: "N/A", condition: "Unknown"};
             setWeather({ city, ...data});
             setLoading(false);
-            
-        })
-    }
+
+        }, 1000);
+    };
 }
