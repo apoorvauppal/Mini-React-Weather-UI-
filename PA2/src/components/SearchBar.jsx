@@ -15,6 +15,7 @@ export default function SearchBar({ onSearch }){
             <input
             type="text"
             value={city}
+            onChange={(e) => setCity}
         </div>
     )
 }
