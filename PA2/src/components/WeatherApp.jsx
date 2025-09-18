@@ -23,4 +23,10 @@ export default function WeatherApp(){
 
         }, 1000);
     };
+
+    return (
+        <div className = "app">
+            <h1
+        </div>
+    )
 }
