@@ -18,7 +18,7 @@ export default function SearchBar({ onSearch }){
             onChange={(e) => setCity(e.target.value)}
             placeholder = "Enter a city"
             />
-            <button onClick = {handleSubmit}>  </button>
+            <button onClick = {handleSubmit}>Get Weather</button>
         </div>
-    )
+    );
 }
