@@ -1,1 +1,3 @@
-function SearchBar({onSearch})
+function SearchBar({onSearch}){
+    return 
+}
