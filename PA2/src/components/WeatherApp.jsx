@@ -12,11 +12,11 @@ export default function WeatherApp(){
                 <WeatherCard
                 city="New York City"
                 temperature={70}
-                condition="Sunny"/>
+                condition="Windy"/>
                 <WeatherCard
-                city="Boston"
-                temperature={60}
-                condition="Cloudy"/>
+                city="Los Angeles"
+                temperature={80}
+                condition="Sunny"/>
             </div>
         </div>
     )
