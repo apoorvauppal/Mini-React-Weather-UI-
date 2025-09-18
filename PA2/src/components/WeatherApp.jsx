@@ -1,3 +1,4 @@
+import { useState } from "react"
 import WeatherCard from "./WeatherCard";
 
 export default function WeatherApp(){
