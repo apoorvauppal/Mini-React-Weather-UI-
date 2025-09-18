@@ -18,7 +18,9 @@ export default function WeatherApp(){
 
         setTimeout(() => {
             const data = mockWeather[city] || {temp: "N/A", condition: "Unknown"};
-            setWeather({ city, ...data})
+            setWeather({ city, ...data});
+            setLoading(false);
+            
         })
     }
 }
