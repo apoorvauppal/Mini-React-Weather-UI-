@@ -15,5 +15,7 @@ export default function WeatherApp(){
     const handleSearch = (city) => {
         setLoading(true);
         setWeather(null);
+
+        setTimeout(() =>)
     }
 }
