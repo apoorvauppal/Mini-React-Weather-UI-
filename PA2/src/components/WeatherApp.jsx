@@ -9,5 +9,5 @@ const mockWeather = {
 }
 
 export default function WeatherApp(){
-    
+    const [loading, setLoading]
 }
