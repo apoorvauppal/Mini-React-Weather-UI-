@@ -9,4 +9,8 @@ export default function SearchBar({ onSearch }){
             setCity("")
         }
     };
+
+    return (
+        <div className = "search-bar"
+    )
 }
