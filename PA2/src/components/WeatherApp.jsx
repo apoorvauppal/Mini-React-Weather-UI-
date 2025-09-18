@@ -11,4 +11,8 @@ const mockWeather = {
 export default function WeatherApp(){
     const [loading, setLoading] = useState(false);
     const[weather, setWeather] = useState(null);
+
+    const handleSearch = (city) => {
+        
+    }
 }
