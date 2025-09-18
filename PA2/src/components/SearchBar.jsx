@@ -4,6 +4,9 @@ export default function SearchBar({ onSearch }){
     const [city, setCity] = useState("");
 
     const handleSubmit = () => {
-        if(createImageBitmap.trim() != )
+        if(createImageBitmap.trim() != ""){
+            onSearch(city);
+            
+        }
     }
 }
