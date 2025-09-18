@@ -3,8 +3,9 @@ import SearchBar from "./SearchBar"
 import WeatherCard from "./WeatherCard";
 
 const mockWeather = {
-    Boston: {temp: "60", condition: "Cloudy"}
-    NYC: { temp: "70", condition: :"Windy"}
+    Boston: {temp: "60", condition: "Cloudy"},
+    NYC: { temp: "70", condition: "Windy"}
+
 }
 
 export default function WeatherApp(){
