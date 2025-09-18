@@ -27,7 +27,9 @@ export default function WeatherApp(){
     return (
         <div className = "app">
             <h1>Weather App</h1>
-            <SearchBar
+            <SearchBar onSearch = {handleSearch} />
+
+            {loading && <p></p>}
         </div>
     )
 }
