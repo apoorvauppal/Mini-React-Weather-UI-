@@ -4,7 +4,7 @@ import WeatherCard from "./WeatherCard";
 
 const mockWeather = {
     Boston: {temp: "60", condition: "Cloudy"}
-    NYC: { temp: ""}
+    NYC: { temp: "70", condition: :"Windy"}
 }
 
 export default function WeatherApp(){
