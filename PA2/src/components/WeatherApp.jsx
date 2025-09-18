@@ -10,10 +10,10 @@ export default function WeatherApp(){
                 temperature={60}
                 condition="Cloudy"/>
                 <WeatherCard
-                city="Boston"
-                temperature={60}
-                condition="Cloudy"/>
-                               <WeatherCard
+                city="New York City"
+                temperature={70}
+                condition="Sunny"/>
+                <WeatherCard
                 city="Boston"
                 temperature={60}
                 condition="Cloudy"/>
