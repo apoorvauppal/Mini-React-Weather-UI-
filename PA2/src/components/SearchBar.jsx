@@ -11,6 +11,10 @@ export default function SearchBar({ onSearch }){
     };
 
     return (
-        <div className = "search-bar"
+        <div className = "search-bar">
+            <input
+            type="text"
+            value={city}
+        </div>
     )
 }
