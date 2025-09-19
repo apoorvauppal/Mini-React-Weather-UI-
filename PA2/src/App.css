@@ -46,7 +46,7 @@
 
 .city{margin: 0 0 8px 0;}
 .details{display: flex; gap: 12px; align-items: center; justify-content: center;}
-
+.temp{font-size: 1.6rem; font-weight:600}
 
 .logo {
   height: 6em;
