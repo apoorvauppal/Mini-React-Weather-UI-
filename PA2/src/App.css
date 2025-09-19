@@ -8,7 +8,8 @@
   max-width: 600px;
   margin: 40px auto;
   padding: 16px;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica"
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  
 }
 
 .logo {
