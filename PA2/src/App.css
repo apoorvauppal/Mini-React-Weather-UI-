@@ -14,7 +14,9 @@
 
 .search-bar {
   display: flex;
-  gap: 8px
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 16px;
 }
 
 .logo {
