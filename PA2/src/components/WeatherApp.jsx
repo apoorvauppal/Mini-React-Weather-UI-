@@ -4,7 +4,7 @@ import WeatherCard from "./WeatherCard";
 
 const mockWeather = {
     Boston: {temp: "60", condition: "Cloudy", icon: "☁️ "},
-    NewYorkCity: { temp: "70", condition: "Windy", icon: "🌀"},
+    NYC: { temp: "70", condition: "Windy", icon: "🌀"},
     LosAngeles: {temp:"80", condition: "Sunny", icon: "☀️"}
 }
 
