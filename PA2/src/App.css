@@ -27,6 +27,10 @@
   border: 1px solid #ddd;
 }
 
+.search-bar button {
+  padding: 8px 12px
+}
+
 .logo {
   height: 6em;
   padding: 1.5em;
