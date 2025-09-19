@@ -4,7 +4,8 @@ export default function SearchBar({ onSearch }){
     const [city, setCity] = useState("");
 
     const handleSubmit = (e) => {
-        if (e)
+        if (e) e.preventDefault();
+        const trimmed = city.trim();
     };
 
     return (
