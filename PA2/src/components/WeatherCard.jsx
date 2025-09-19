@@ -1,7 +1,7 @@
-function WeatherCard({city, temperature, condition}){
+function WeatherCard({city, temp, condition}){
   return(
     <div className='weather-card'>
-      <h3>{city} {temperature} {condition}</h3>
+      <h3>{city} {temp} {condition}</h3>
     </div>
   );
 }
