@@ -6,6 +6,10 @@ export default function SearchBar({ onSearch }){
     const handleSubmit = (e) => {
         if (e) e.preventDefault();
         const trimmed = city.trim();
+        if(trimmed !== ""){
+            onSearch(trimmed);
+            setCity("")
+        }
     };
 
     return (
