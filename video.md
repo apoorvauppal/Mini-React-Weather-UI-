@@ -22,7 +22,8 @@ As part of your assignment submission, you must include a short video demonstrat
 4. Paste the link below in this file:
 
 ```markdown
-Replace me with your Google Drive video link
+https://drive.google.com/file/d/1J25fFxhVzhdyHhpGs37NRz7S4DCncNcc/view?usp=sharing
+
 ```
 
 ---
