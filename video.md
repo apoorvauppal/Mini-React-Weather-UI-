@@ -23,7 +23,6 @@ As part of your assignment submission, you must include a short video demonstrat
 
 ```markdown
 https://drive.google.com/file/d/1J25fFxhVzhdyHhpGs37NRz7S4DCncNcc/view?usp=sharing
-
 ```
 
 ---
