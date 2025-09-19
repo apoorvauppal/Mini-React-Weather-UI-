@@ -36,6 +36,7 @@ export default function WeatherApp(){
                 city = {weather.city}
                 temp={weather.temp}
                 condition={weather.condition}
+                icon={weather.icon}
                 />
             )}
         </div>
